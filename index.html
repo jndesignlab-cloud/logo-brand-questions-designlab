@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brand Nouns Questionnaire | DesignLab Creative Studios</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <header class="hero-card">
+      <div class="brand-mark">DL</div>
+      <p class="eyebrow">DesignLab Creative Studios</p>
+      <h1>Brand Nouns Questionnaire</h1>
+      <p class="hero-copy">Help us understand your logo project before we start designing. Answer as honestly and clearly as possible.</p>
+      <div class="hero-meta">
+        <span>Logo Project Discovery</span>
+        <span id="versionTag">v1.0.0</span>
+      </div>
+    </header>
+
+    <section class="form-card">
+      <div class="progress-wrap">
+        <div class="progress-label"><span id="stepLabel">Step 1 of 5</span><span id="progressPercent">20%</span></div>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+
+      <form id="questionnaireForm">
+        <section class="form-step active" data-step="1">
+          <h2>Project Basics</h2>
+          <p class="section-note">Start with your business and contact details.</p>
+          <div class="grid two">
+            <label>Client Name<input required name="client_name" placeholder="Your name" /></label>
+            <label>Email<input required type="email" name="email" placeholder="you@email.com" /></label>
+          </div>
+          <label>Business / Brand Name<input required name="brand_name" placeholder="Example: CoziSleep" /></label>
+          <label>Business Type / Industry<input required name="industry" placeholder="Example: Mattress store, cafe, clinic, school org" /></label>
+          <label>Short Business Description<textarea required name="business_description" placeholder="What does the business do? What do you offer?"></textarea></label>
+        </section>
+
+        <section class="form-step" data-step="2">
+          <h2>Audience & Personality</h2>
+          <p class="section-note">This helps us shape the logo tone.</p>
+          <label>Who is your target audience?<textarea required name="target_audience" placeholder="Example: young professionals, students, parents, small business owners"></textarea></label>
+          <label>Choose 3–6 brand personality words<input required name="personality_words" placeholder="Example: premium, calm, friendly, modern, trustworthy" /></label>
+          <label>What should people feel when they see your brand?<textarea name="desired_feeling" placeholder="Example: safe, excited, confident, relaxed"></textarea></label>
+        </section>
+
+        <section class="form-step" data-step="3">
+          <h2>Brand Nouns</h2>
+          <p class="section-note">Nouns are visual anchors. They help us generate meaningful logo directions.</p>
+          <label>Main Brand Nouns<input required name="brand_nouns" placeholder="Example: cloud, home, shield, spark, leaf, crown" /></label>
+          <label>Symbols or objects you want to explore<textarea name="symbols_explore" placeholder="List symbols you like, even rough ideas."></textarea></label>
+          <label>Symbols or objects to avoid<textarea name="symbols_avoid" placeholder="Anything you dislike or do not want included?"></textarea></label>
+        </section>
+
+        <section class="form-step" data-step="4">
+          <h2>Visual Direction</h2>
+          <p class="section-note">Tell us what kind of logo fits your brand.</p>
+          <div class="grid two">
+            <label>Preferred Logo Style<select required name="logo_style"><option value="">Select one</option><option>Minimal</option><option>Modern</option><option>Luxury</option><option>Playful</option><option>Corporate</option><option>Organic</option><option>Bold</option><option>Not sure yet</option></select></label>
+            <label>Color Direction<input name="color_direction" placeholder="Example: blue and white, earth tones, black and gold" /></label>
+          </div>
+          <label>References / Pegs<textarea name="references" placeholder="Paste links or describe brands/logos you like."></textarea></label>
+          <label>Competitors or similar brands<textarea name="competitors" placeholder="Who are your competitors or similar brands?"></textarea></label>
+        </section>
+
+        <section class="form-step" data-step="5">
+          <h2>Final Notes</h2>
+          <p class="section-note">Last details before submission.</p>
+          <div class="grid two">
+            <label>Deadline<input name="deadline" type="date" /></label>
+            <label>Budget Range<input name="budget" placeholder="Example: ₱2,000–₱5,000" /></label>
+          </div>
+          <label>Additional Notes<textarea name="notes" placeholder="Anything else we should know?"></textarea></label>
+          <div class="summary-box" id="previewSummary">Your auto-summary will appear after submission.</div>
+        </section>
+
+        <div class="form-actions">
+          <button type="button" class="btn secondary" id="prevBtn">Back</button>
+          <button type="button" class="btn" id="nextBtn">Next</button>
+          <button type="submit" class="btn submit hidden" id="submitBtn">Submit Questionnaire</button>
+        </div>
+      </form>
+
+      <div id="responseState" class="response-state hidden"></div>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin | Brand Nouns Questionnaire</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="page-shell admin-shell">
+    <header class="hero-card compact">
+      <div class="brand-mark">DL</div>
+      <p class="eyebrow">Admin Dashboard</p>
+      <h1>Questionnaire Responses</h1>
+      <p class="hero-copy">View submitted logo project questionnaires and generated summaries.</p>
+      <div class="admin-controls">
+        <input id="adminKey" type="password" placeholder="Admin key" />
+        <button class="btn" id="loadResponses">Load Responses</button>
+      </div>
+    </header>
+
+    <section class="admin-toolbar hidden" id="adminToolbar">
+      <input id="searchInput" placeholder="Search brand, client, industry..." />
+      <button class="btn secondary" id="refreshBtn">Refresh</button>
+    </section>
+
+    <section id="adminState" class="response-state hidden"></section>
+    <section id="responsesList" class="responses-list"></section>
+  </main>
+
+  <template id="responseTemplate">
+    <article class="response-card">
+      <div class="response-header">
+        <div>
+          <p class="eyebrow response-date"></p>
+          <h2 class="brand-name"></h2>
+          <p class="client-line"></p>
+        </div>
+        <span class="pill industry-pill"></span>
+      </div>
+      <div class="auto-summary"></div>
+      <details>
+        <summary>View full answers</summary>
+        <div class="answer-grid"></div>
+      </details>
+    </article>
+  </template>
+
+  <script src="js/config.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
